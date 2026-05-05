@@ -1,0 +1,26 @@
+# Customer Segmentation Analysis
+
+## 📌 Objective
+To segment customers based on demographics and behavior.
+
+## 🧠 Methodology
+K-Means clustering was used to group customers based on:
+- Annual Income
+- Spending Score
+
+## 📊 Analysis
+Customers were divided into 5 segments:
+- Premium Customers
+- Budget Customers
+- Impulsive Buyers
+- Careful Customers
+- Average Customers
+
+## 📈 Insights
+This segmentation helps businesses:
+- Target customers effectively
+- Improve marketing strategies
+- Increase sales
+
+## 🌐 Live Project
+(Add your GitHub Pages link here)
